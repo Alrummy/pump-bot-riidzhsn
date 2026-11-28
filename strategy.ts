@@ -43,9 +43,9 @@ export interface Params {
 export const DEFAULT_PARAMS: Params = {
   windowSlots: 40,
   minAgeSlots: 900,
-  minNetInflowSol: 2.5,
+  minNetInflowSol: 3,
   minBuyTrades: 8,
-  minDistinctBuyers: 8,
+  minDistinctBuyers: 10,
   minPriceRise: 0.10,
   maxPriceRise: 0.65,
   minPriceNearHigh: 0.985,
